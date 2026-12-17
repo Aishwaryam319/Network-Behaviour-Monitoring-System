@@ -1,0 +1,6 @@
+{
+  "name": "NetGuard — Network Behaviour Monitoring System",
+  "description": "Web-based Network Behaviour Monitoring System that tracks network traffic, detects five categories of anomalous activity with configurable rules, and generates security alerts and CSV reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

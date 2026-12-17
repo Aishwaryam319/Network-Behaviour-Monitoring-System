@@ -1,0 +1,4 @@
+Flask==3.1.0
+pandas==2.2.3
+# Optional for real packet sniffing (requires admin/root privileges & libpcap/Npcap):
+# scapy==2.6.1

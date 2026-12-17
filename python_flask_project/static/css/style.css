@@ -1,0 +1,17 @@
+.nbms-body {
+  background-color: #060d1a;
+  color: #e2e8f0;
+}
+
+.nbms-sidebar {
+  width: 240px;
+  background-color: #081226;
+  border-right: 1px solid #1a2d4f;
+  flex-shrink: 0;
+}
+
+.nbms-card {
+  background-color: #0b162c;
+  border: 1px solid #1a2d4f;
+  border-radius: 8px;
+}
